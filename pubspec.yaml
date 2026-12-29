@@ -1,8 +1,9 @@
 name: reactive_mvvm
 description: Reactive MVVM Library that facilitates complex state scenarios especially form entry styled after bloc using RxDart.
 version: 1.0.21
-homepage: https://github.com/4D-Technologies/reactive-mvvm
-repository: https://github.com/4D-Technologies/reactive-mvvm
+homepage: https://github.com/Objective-Holdings-Inc/reactive-mvvm
+repository: https://github.com/Objective-Holdings-Inc/reactive-mvvm
+issue_tracker: https://github.com/Objective-Holdings-Inc/reactive-mvvm/issues
 
 environment:
   sdk: ">=2.17.0 <3.0.0"
